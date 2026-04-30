@@ -21,7 +21,7 @@ export function sendOrderToWhatsApp(items: CartItem[]) {
     0
   );
 
-  const message = `*New Order - Mauli Mart*
+  const message = `*New Order B2B - MauliMart*
 
 Hello,
 

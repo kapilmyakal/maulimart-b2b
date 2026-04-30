@@ -3,7 +3,7 @@ import "@fortawesome/fontawesome-free/css/all.min.css";
 // import styles from "./FloatingWhatsApp.module.scss"; // optional if you want extra styling
 
 const FloatingWhatsApp: React.FC = () => {
-  const message = `Hi Mauli Mart, I'm interested in products. Please share more details.`;
+  const message = `Hi MauliMart, I'm interested in products. Please share more details`;
   const encoded = encodeURIComponent(message);
   const url = `https://wa.me/+919665655595?text=${encoded}`;
 

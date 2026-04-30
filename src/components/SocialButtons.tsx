@@ -3,7 +3,7 @@ import styles from "./SocialButtons.module.scss";
 import "@fortawesome/fontawesome-free/css/all.min.css";
 
 const SocialButtons: React.FC = () => {
-  const message = `Hi Mauli Mart, I'm interested in products. Please share more details.`;
+  const message = `Hi MauliMart, I'm interested in products. Please share more details.`;
   const encoded = encodeURIComponent(message);
 
   const socialLinks = [
